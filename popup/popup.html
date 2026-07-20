@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YT AdBlocker</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="36" height="36">
+            <rect width="48" height="48" rx="12" fill="#c62828" />
+            <path
+              d="M18 14h12a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6v-8a6 6 0 0 1 6-6zm4.2 5.2v9.6l8.4-4.8-8.4-4.8z"
+              fill="#fff"
+            />
+            <path
+              d="M34 12l2.2-2.2M36.2 16.5 38 14.7M31.8 9.8 33.6 8"
+              stroke="#fff"
+              stroke-width="2.2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </div>
+        <div class="titles">
+          <h1>YT AdBlocker</h1>
+          <p class="tagline">Free forever. Ads out of the way.</p>
+        </div>
+      </header>
+
+      <section class="status-card" aria-live="polite">
+        <div class="status-row">
+          <div>
+            <p class="label">Protection</p>
+            <p id="statusText" class="status-on">On</p>
+          </div>
+          <label class="switch" title="Toggle ad blocking">
+            <input type="checkbox" id="enabledToggle" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Ads blocked</span>
+          <strong id="blockCount">0</strong>
+        </div>
+      </section>
+
+      <section class="info">
+        <p>
+          Blocks YouTube video ads, banners, overlays, and many anti-adblock
+          prompts. 100% free — no accounts, no paywall.
+        </p>
+      </section>
+
+      <section class="donate" id="donateSection">
+        <h2>Keep it free</h2>
+        <p>
+          Optional donations help cover hosting and updates. Never required —
+          the blocker stays free either way.
+        </p>
+        <div class="donate-actions">
+          <a
+            class="btn primary"
+            id="donateBtn"
+            href="https://www.buymeacoffee.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buy me a coffee
+          </a>
+          <button type="button" class="btn ghost" id="dismissDonate">
+            Maybe later
+          </button>
+        </div>
+        <p class="hint">
+          Tip: replace the donation link in
+          <code>popup/popup.js</code> with your own.
+        </p>
+      </section>
+
+      <footer>
+        <span>v1.0.0 · Open source</span>
+        <a
+          href="https://github.com/jwhite22397-dev/YTAdBlocker"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub</a
+        >
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

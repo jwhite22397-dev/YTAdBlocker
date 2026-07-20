@@ -1,0 +1,53 @@
+/* YT AdBlocker — hide ad surfaces as early as possible */
+
+ytd-ad-slot-renderer,
+ytd-banner-promo-renderer,
+ytd-statement-banner-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-video-renderer,
+ytd-player-legacy-desktop-watch-ads-renderer,
+ytd-action-companion-ad-renderer,
+ytd-display-ad-renderer,
+ytd-ad-slot-renderer *,
+#player-ads,
+#masthead-ad,
+#panels ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+.video-ads,
+.ytp-ad-module,
+.ytp-ad-overlay-container,
+.ytp-ad-player-overlay,
+.ytp-ad-player-overlay-layout,
+.ytp-ad-image-overlay,
+.ytp-ad-text-overlay,
+.ytp-ad-progress,
+.ytp-ad-progress-list,
+.ytp-ad-message-container,
+.ytp-ad-action-interstitial,
+ytm-promoted-sparkles-text-search-renderer,
+ytm-companion-ad-renderer,
+.ytmusic-mealbar-promo-renderer {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+/* When the extension is toggled off from the popup */
+html.yt-adblocker-off ytd-ad-slot-renderer,
+html.yt-adblocker-off #player-ads,
+html.yt-adblocker-off #masthead-ad,
+html.yt-adblocker-off .video-ads,
+html.yt-adblocker-off .ytp-ad-module {
+  display: revert !important;
+  visibility: revert !important;
+  height: revert !important;
+  max-height: revert !important;
+  overflow: revert !important;
+  pointer-events: revert !important;
+}
